@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Zakat Gold App</string>
+    <string name="gold_weight_hint">Enter Gold Weight (grams)</string>
+    <string name="gold_value_hint">Enter Gold Value per gram (RM)</string>
+    <string name="calculate">Calculate</string>
+    <string name="reset">Reset</string>
+</resources>
